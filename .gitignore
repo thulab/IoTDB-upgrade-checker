@@ -1,0 +1,22 @@
+# Package output
+dist/
+
+# Generated validation output
+report.json
+summary.txt
+summary.csv
+target_count_raw.txt
+target_count_normalized.txt
+value_compare.tsv
+validation.sql
+expected_values.tsv
+sql_*_raw.txt
+sql_*_normalized.txt
+count_diff.txt
+
+# Common transient files
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
